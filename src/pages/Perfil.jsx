@@ -14,7 +14,7 @@ import { favoriteKey, favoriteTitle } from '../services/favorite-games-model';
 import '../styles/game-picker.css';
 import '../styles/components.css';
 import '../styles/perfil.css';
-import avatar from '../assets/default-avatar.png';
+import avatar from '../assets/default-avatar.png'; 
 
 const EMPTY_MESSAGE = { reviews: 'Você ainda não avaliou nenhum jogo.', listas: 'Você ainda não criou uma lista.' };
 

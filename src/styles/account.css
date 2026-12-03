@@ -262,6 +262,7 @@
 .list-tile h2 a {
     color: var(--color-text);
     text-decoration: none;
+    text-shadow: 1px 1px 12px var(--color-accent-dark);
 }
 
 .list-tile h2 a::after {

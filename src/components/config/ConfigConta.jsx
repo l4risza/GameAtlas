@@ -115,6 +115,6 @@ export default function ConfigConta() {
         <div className="config-actions">
             <button type="button" className="config-btn config-btn--outline" disabled title="Em breve">Desativar conta</button>
         </div>
-        <p className="config-hint">A desativação de conta ainda não está disponível.</p>
+        <p className="config-hint">A desativação de conta não está disponível.</p>
     </>;
 }
