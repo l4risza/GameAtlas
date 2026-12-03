@@ -86,7 +86,10 @@ export default function Reviews() {
                         <span>{rawgId && <Link to="/reviews">Ver todas as reviews</Link>}</span>
                         <label className="account-order">Ordenar por
                             <select className="account-select" value={order}
-                                onChange={(event) => setParams(query({ ordem: event.target.value === 'antigas' ? 'antigas' : '' }))}>
+                                onChange={(event) => {
+                                    const value = event.target.value;
+                                    setParams(query({ ordem: value === 'recentes' ? '' : value, page: '' }));
+                                }}>
                                 <option value="recentes">Mais recentes</option>
                                 <option value="populares">Mais populares</option>
                                 <option value="antigas">Mais antigas</option>
